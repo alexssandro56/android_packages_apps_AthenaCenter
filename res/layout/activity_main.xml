@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The ATHENA Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <ImageView
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:layout_gravity="center_horizontal"
+            android:src="@drawable/ic_athena"
+            android:tint="?android:attr/colorAccent"
+            android:importantForAccessibility="no" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center"
+            android:text="@string/about_title"
+            android:textAppearance="?android:attr/textAppearanceLarge" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="@string/about_tagline"
+            android:textColor="?android:attr/textColorSecondary" />
+
+        <TextView style="@style/InfoLabel" android:text="@string/label_version" />
+        <TextView style="@style/InfoValue" android:id="@+id/rom_version" />
+        <TextView style="@style/InfoLabel" android:text="@string/label_build_type" />
+        <TextView style="@style/InfoValue" android:id="@+id/rom_build_type" />
+        <TextView style="@style/InfoLabel" android:text="@string/label_maintainer" />
+        <TextView style="@style/InfoValue" android:id="@+id/rom_maintainer" />
+        <TextView style="@style/InfoLabel" android:text="@string/label_device" />
+        <TextView style="@style/InfoValue" android:id="@+id/rom_device" />
+        <TextView style="@style/InfoLabel" android:text="@string/label_android" />
+        <TextView style="@style/InfoValue" android:id="@+id/rom_android" />
+
+        <Switch
+            android:id="@+id/game_mode_active"
+            style="@style/OptionSwitch"
+            android:layout_marginTop="32dp"
+            android:text="@string/game_mode"
+            android:textAppearance="?android:attr/textAppearanceLarge" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/game_mode_summary"
+            android:textColor="?android:attr/textColorSecondary" />
+
+        <TextView style="@style/InfoLabel"
+            android:layout_marginTop="24dp"
+            android:text="@string/game_mode_includes" />
+
+        <Switch android:id="@+id/opt_dnd" style="@style/OptionSwitch"
+            android:text="@string/opt_dnd" />
+        <Switch android:id="@+id/opt_no_heads_up" style="@style/OptionSwitch"
+            android:text="@string/opt_no_heads_up" />
+        <Switch android:id="@+id/opt_manual_brightness" style="@style/OptionSwitch"
+            android:text="@string/opt_manual_brightness" />
+        <Switch android:id="@+id/opt_keep_screen_on" style="@style/OptionSwitch"
+            android:text="@string/opt_keep_screen_on" />
+    </LinearLayout>
+</ScrollView>

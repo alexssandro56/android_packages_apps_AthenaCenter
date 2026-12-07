@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The ATHENA Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">Athena Center</string>
+    <string name="on">On</string>
+    <string name="off">Off</string>
+
+    <string name="about_title">ATHENA</string>
+    <string name="about_tagline">Wisdom and strategy.</string>
+    <string name="label_version">Version</string>
+    <string name="label_build_type">Build type</string>
+    <string name="label_maintainer">Maintainer</string>
+    <string name="label_device">Device</string>
+    <string name="label_android">Android · security patch</string>
+
+    <string name="game_mode">Game mode</string>
+    <string name="game_mode_summary">Turn it on from here or from the Quick Settings tile.</string>
+    <string name="game_mode_includes">When game mode is on</string>
+    <string name="opt_dnd">Do Not Disturb (priority only)</string>
+    <string name="opt_no_heads_up">Hide pop-up notifications</string>
+    <string name="opt_manual_brightness">Turn off adaptive brightness</string>
+    <string name="opt_keep_screen_on">Keep the screen on for 30 minutes</string>
+</resources>

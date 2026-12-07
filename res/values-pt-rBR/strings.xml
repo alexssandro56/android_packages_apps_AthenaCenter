@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The ATHENA Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="on">Ativado</string>
+    <string name="off">Desativado</string>
+
+    <string name="about_tagline">Sabedoria e estratégia.</string>
+    <string name="label_version">Versão</string>
+    <string name="label_build_type">Tipo de build</string>
+    <string name="label_maintainer">Mantenedor</string>
+    <string name="label_device">Aparelho</string>
+    <string name="label_android">Android · patch de segurança</string>
+
+    <string name="game_mode">Modo Jogo</string>
+    <string name="game_mode_summary">Ative aqui ou pelo bloco nas Configurações rápidas.</string>
+    <string name="game_mode_includes">Quando o Modo Jogo está ativado</string>
+    <string name="opt_dnd">Não perturbe (só prioridade)</string>
+    <string name="opt_no_heads_up">Esconder notificações flutuantes</string>
+    <string name="opt_manual_brightness">Desativar brilho adaptável</string>
+    <string name="opt_keep_screen_on">Manter a tela ligada por 30 minutos</string>
+</resources>

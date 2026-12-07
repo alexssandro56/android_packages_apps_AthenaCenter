@@ -1,0 +1,25 @@
+//
+// SPDX-FileCopyrightText: The ATHENA Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+android_app {
+    name: "AthenaCenter",
+    srcs: ["src/**/*.java"],
+    resource_dirs: ["res"],
+    manifest: "AndroidManifest.xml",
+
+    platform_apis: true,
+    certificate: "platform",
+    privileged: true,
+    system_ext_specific: true,
+
+    required: ["privapp_whitelist_org.athena.center.xml"],
+}
+
+prebuilt_etc {
+    name: "privapp_whitelist_org.athena.center.xml",
+    src: "privapp_whitelist_org.athena.center.xml",
+    system_ext_specific: true,
+    sub_dir: "permissions",
+}
