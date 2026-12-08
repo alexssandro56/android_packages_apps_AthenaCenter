@@ -23,4 +23,16 @@
     <string name="opt_no_heads_up">Hide pop-up notifications</string>
     <string name="opt_manual_brightness">Turn off adaptive brightness</string>
     <string name="opt_keep_screen_on">Keep the screen on for 30 minutes</string>
+
+    <string name="features_title">ATHENA features</string>
+    <string name="feature_pentas">Pentas</string>
+    <string name="feature_pentas_summary">Game sidebar, per-game tuning and performance</string>
+    <string name="feature_optimizer">Optimizer</string>
+    <string name="feature_optimizer_summary">Clean caches and optimize apps</string>
+    <string name="feature_charging">Charging</string>
+    <string name="feature_charging_summary">Bypass charging and charge limit</string>
+    <string name="feature_weather">Weather</string>
+    <string name="feature_weather_summary">Forecast and weather settings</string>
+    <string name="feature_updates">Updates</string>
+    <string name="feature_updates_summary">Check for a new ATHENA build</string>
 </resources>

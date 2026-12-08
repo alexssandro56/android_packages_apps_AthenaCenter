@@ -21,4 +21,16 @@
     <string name="opt_no_heads_up">Esconder notificações flutuantes</string>
     <string name="opt_manual_brightness">Desativar brilho adaptável</string>
     <string name="opt_keep_screen_on">Manter a tela ligada por 30 minutos</string>
+
+    <string name="features_title">Recursos da ATHENA</string>
+    <string name="feature_pentas">Pentas</string>
+    <string name="feature_pentas_summary">Barra lateral de jogos, ajustes por jogo e desempenho</string>
+    <string name="feature_optimizer">Otimizador</string>
+    <string name="feature_optimizer_summary">Limpar caches e otimizar apps</string>
+    <string name="feature_charging">Carregamento</string>
+    <string name="feature_charging_summary">Carregamento bypass e limite de carga</string>
+    <string name="feature_weather">Clima</string>
+    <string name="feature_weather_summary">Previsão do tempo e ajustes do clima</string>
+    <string name="feature_updates">Atualizações</string>
+    <string name="feature_updates_summary">Procurar uma build nova da ATHENA</string>
 </resources>

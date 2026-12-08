@@ -48,6 +48,18 @@
         <TextView style="@style/InfoLabel" android:text="@string/label_android" />
         <TextView style="@style/InfoValue" android:id="@+id/rom_android" />
 
+        <TextView
+            android:id="@+id/features_header"
+            style="@style/InfoLabel"
+            android:layout_marginTop="32dp"
+            android:text="@string/features_title" />
+
+        <LinearLayout
+            android:id="@+id/features"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
         <Switch
             android:id="@+id/game_mode_active"
             style="@style/OptionSwitch"
