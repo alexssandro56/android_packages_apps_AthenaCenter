@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The ATHENA Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<!-- ATHENA Hub color roles, light theme (Brazil palette, MD3 Expressive).
+     Text pairs are >= 4.5:1 and UI parts >= 3:1 against their surfaces. -->
+<resources>
+    <color name="athena_primary">#FF00612A</color>
+    <color name="athena_on_primary">#FFFFFFFF</color>
+    <color name="athena_primary_container">#FFC8EDD2</color>
+    <color name="athena_primary_container_border">#FF8CCB9F</color>
+    <color name="athena_on_primary_container">#FF00210C</color>
+    <color name="athena_on_primary_container_variant">#FF2F4D38</color>
+
+    <color name="athena_secondary">#FFFFDF00</color>
+    <color name="athena_on_secondary">#FF002776</color>
+
+    <color name="athena_tertiary_container">#FF002776</color>
+    <color name="athena_on_tertiary_container">#FFDAE2FF</color>
+
+    <color name="athena_surface">#FFF6FBF3</color>
+    <color name="athena_surface_container">#FFE8EFE5</color>
+    <color name="athena_surface_container_border">#FFC1C9BF</color>
+    <color name="athena_on_surface">#FF181D19</color>
+    <color name="athena_on_surface_variant">#FF414941</color>
+    <color name="athena_outline">#FF72796F</color>
+
+    <!-- Section titles: green on light, yellow on dark. -->
+    <color name="athena_section_title">#FF00612A</color>
+
+    <!-- Tile accents, alternating green / yellow / light blue. -->
+    <color name="athena_accent_green">#FF00612A</color>
+    <color name="athena_accent_yellow">#FF7A5F00</color>
+    <color name="athena_accent_blue">#FF3355AA</color>
+
+    <!-- The "A" mark: yellow legs, green bar. -->
+    <color name="athena_mark_yellow">#FFC9A800</color>
+    <color name="athena_mark_green">#FF00612A</color>
+
+    <color name="athena_ripple">#1F181D19</color>
+</resources>
