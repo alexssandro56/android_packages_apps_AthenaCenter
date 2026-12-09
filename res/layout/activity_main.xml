@@ -3,55 +3,135 @@
      SPDX-FileCopyrightText: The ATHENA Project
      SPDX-License-Identifier: Apache-2.0
 -->
+<!-- ATHENA Hub, top to bottom: header, the game mode card, its options as a group,
+     the ROM features as a two-column grid and, last, About ATHENA. -->
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="@color/athena_surface"
     android:fitsSystemWindows="true">
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="vertical"
-        android:padding="24dp">
+        android:paddingStart="@dimen/athena_page_gutter"
+        android:paddingEnd="@dimen/athena_page_gutter"
+        android:paddingTop="8dp"
+        android:paddingBottom="32dp">
 
-        <ImageView
-            android:layout_width="72dp"
-            android:layout_height="72dp"
-            android:layout_gravity="center_horizontal"
-            android:src="@drawable/ic_athena"
-            android:tint="?android:attr/colorAccent"
-            android:importantForAccessibility="no" />
-
-        <TextView
+        <!-- 1. Header: round back button, the ATHENA mark and the title. -->
+        <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="12dp"
-            android:gravity="center"
-            android:text="@string/about_title"
-            android:textAppearance="?android:attr/textAppearanceLarge" />
+            android:minHeight="64dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
 
-        <TextView
+            <ImageButton
+                android:id="@+id/back"
+                android:layout_width="@dimen/athena_touch_target"
+                android:layout_height="@dimen/athena_touch_target"
+                android:background="@drawable/bg_back_button"
+                android:src="@drawable/ic_arrow_back"
+                android:tint="@color/athena_on_surface"
+                android:scaleType="center"
+                android:stateListAnimator="@animator/athena_press_spring"
+                android:contentDescription="@string/navigate_up" />
+
+            <ImageView
+                android:layout_width="34dp"
+                android:layout_height="34dp"
+                android:layout_marginStart="12dp"
+                android:src="@drawable/ic_athena_a"
+                android:importantForAccessibility="no" />
+
+            <TextView
+                style="@style/AthenaHub.Title"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="10dp"
+                android:text="@string/hub_title"
+                android:accessibilityHeading="true" />
+        </LinearLayout>
+
+        <!-- 2. Highlight card: game mode. -->
+        <FrameLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:gravity="center"
-            android:text="@string/about_tagline"
-            android:textColor="?android:attr/textColorSecondary" />
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_hero"
+            android:clipToOutline="true">
 
-        <TextView style="@style/InfoLabel" android:text="@string/label_version" />
-        <TextView style="@style/InfoValue" android:id="@+id/rom_version" />
-        <TextView style="@style/InfoLabel" android:text="@string/label_build_type" />
-        <TextView style="@style/InfoValue" android:id="@+id/rom_build_type" />
-        <TextView style="@style/InfoLabel" android:text="@string/label_maintainer" />
-        <TextView style="@style/InfoValue" android:id="@+id/rom_maintainer" />
-        <TextView style="@style/InfoLabel" android:text="@string/label_device" />
-        <TextView style="@style/InfoValue" android:id="@+id/rom_device" />
-        <TextView style="@style/InfoLabel" android:text="@string/label_android" />
-        <TextView style="@style/InfoValue" android:id="@+id/rom_android" />
+            <ImageView
+                android:layout_width="150dp"
+                android:layout_height="150dp"
+                android:layout_gravity="bottom|end"
+                android:layout_marginEnd="-18dp"
+                android:layout_marginBottom="-22dp"
+                android:alpha="0.18"
+                android:src="@drawable/ic_athena_a"
+                android:importantForAccessibility="no" />
 
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <ImageView
+                    android:layout_width="@dimen/athena_icon_ring"
+                    android:layout_height="@dimen/athena_icon_ring"
+                    android:background="@drawable/bg_icon_ring_hero"
+                    android:src="@drawable/ic_game_mode"
+                    android:tint="@color/athena_primary"
+                    android:scaleType="center"
+                    android:importantForAccessibility="no" />
+
+                <Switch
+                    android:id="@+id/game_mode_active"
+                    style="@style/AthenaHub.Switch"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="@string/game_mode"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/athena_on_primary_container" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:layout_marginEnd="56dp"
+                    android:text="@string/game_mode_summary"
+                    android:textSize="14sp"
+                    android:textColor="@color/athena_on_primary_container_variant" />
+            </LinearLayout>
+        </FrameLayout>
+
+        <!-- 3. Game mode options, as a group. -->
+        <TextView
+            style="@style/AthenaHub.SectionTitle"
+            android:text="@string/game_mode_includes" />
+
+        <Switch android:id="@+id/opt_dnd" style="@style/OptionSwitch"
+            android:layout_marginTop="0dp"
+            android:background="@drawable/bg_group_top"
+            android:text="@string/opt_dnd" />
+        <Switch android:id="@+id/opt_no_heads_up" style="@style/OptionSwitch"
+            android:text="@string/opt_no_heads_up" />
+        <Switch android:id="@+id/opt_manual_brightness" style="@style/OptionSwitch"
+            android:text="@string/opt_manual_brightness" />
+        <Switch android:id="@+id/opt_keep_screen_on" style="@style/OptionSwitch"
+            android:background="@drawable/bg_group_bottom"
+            android:text="@string/opt_keep_screen_on" />
+
+        <!-- 4. ROM features: two-column grid, filled in by MainActivity. -->
         <TextView
             android:id="@+id/features_header"
-            style="@style/InfoLabel"
-            android:layout_marginTop="32dp"
+            style="@style/AthenaHub.SectionTitle"
             android:text="@string/features_title" />
 
         <LinearLayout
@@ -60,30 +140,68 @@
             android:layout_height="wrap_content"
             android:orientation="vertical" />
 
-        <Switch
-            android:id="@+id/game_mode_active"
-            style="@style/OptionSwitch"
-            android:layout_marginTop="32dp"
-            android:text="@string/game_mode"
-            android:textAppearance="?android:attr/textAppearanceLarge" />
-
+        <!-- 5. About ATHENA, last. -->
         <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="@string/game_mode_summary"
-            android:textColor="?android:attr/textColorSecondary" />
+            style="@style/AthenaHub.SectionTitle"
+            android:text="@string/about_section" />
 
-        <TextView style="@style/InfoLabel"
-            android:layout_marginTop="24dp"
-            android:text="@string/game_mode_includes" />
+        <LinearLayout
+            style="@style/AthenaHub.GroupRow"
+            android:layout_marginTop="0dp"
+            android:background="@drawable/bg_group_top"
+            android:orientation="horizontal">
 
-        <Switch android:id="@+id/opt_dnd" style="@style/OptionSwitch"
-            android:text="@string/opt_dnd" />
-        <Switch android:id="@+id/opt_no_heads_up" style="@style/OptionSwitch"
-            android:text="@string/opt_no_heads_up" />
-        <Switch android:id="@+id/opt_manual_brightness" style="@style/OptionSwitch"
-            android:text="@string/opt_manual_brightness" />
-        <Switch android:id="@+id/opt_keep_screen_on" style="@style/OptionSwitch"
-            android:text="@string/opt_keep_screen_on" />
+            <ImageView
+                android:layout_width="@dimen/athena_icon_ring"
+                android:layout_height="@dimen/athena_icon_ring"
+                android:background="@drawable/bg_icon_ring_yellow"
+                android:src="@drawable/ic_athena"
+                android:tint="@color/athena_accent_yellow"
+                android:scaleType="center"
+                android:importantForAccessibility="no" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="16dp"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/AthenaHub.CardTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="20sp"
+                    android:text="@string/about_title" />
+
+                <TextView
+                    style="@style/AthenaHub.Summary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/about_tagline" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout style="@style/AthenaHub.GroupRow">
+            <TextView style="@style/InfoLabel" android:text="@string/label_version" />
+            <TextView style="@style/InfoValue" android:id="@+id/rom_version" />
+        </LinearLayout>
+        <LinearLayout style="@style/AthenaHub.GroupRow">
+            <TextView style="@style/InfoLabel" android:text="@string/label_build_type" />
+            <TextView style="@style/InfoValue" android:id="@+id/rom_build_type" />
+        </LinearLayout>
+        <LinearLayout style="@style/AthenaHub.GroupRow">
+            <TextView style="@style/InfoLabel" android:text="@string/label_maintainer" />
+            <TextView style="@style/InfoValue" android:id="@+id/rom_maintainer" />
+        </LinearLayout>
+        <LinearLayout style="@style/AthenaHub.GroupRow">
+            <TextView style="@style/InfoLabel" android:text="@string/label_device" />
+            <TextView style="@style/InfoValue" android:id="@+id/rom_device" />
+        </LinearLayout>
+        <LinearLayout style="@style/AthenaHub.GroupRow"
+            android:background="@drawable/bg_group_bottom">
+            <TextView style="@style/InfoLabel" android:text="@string/label_android" />
+            <TextView style="@style/InfoValue" android:id="@+id/rom_android" />
+        </LinearLayout>
     </LinearLayout>
 </ScrollView>
