@@ -4,6 +4,8 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
+    <string name="navigate_up">Voltar</string>
+    <string name="about_section">Sobre o ATHENA</string>
     <string name="on">Ativado</string>
     <string name="off">Desativado</string>
 
