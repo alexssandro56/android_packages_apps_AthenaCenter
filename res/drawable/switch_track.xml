@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The ATHENA Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<!-- Switch track: green when on, outlined when off. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="true">
+        <shape android:shape="rectangle">
+            <size android:width="52dp" android:height="32dp" />
+            <corners android:radius="@dimen/athena_radius_pill" />
+            <solid android:color="@color/athena_primary" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <size android:width="52dp" android:height="32dp" />
+            <corners android:radius="@dimen/athena_radius_pill" />
+            <solid android:color="@color/athena_surface" />
+            <stroke android:width="2dp" android:color="@color/athena_outline" />
+        </shape>
+    </item>
+</selector>

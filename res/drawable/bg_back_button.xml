@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The ATHENA Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<!-- Round 48dp back button. -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="@color/athena_ripple">
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="@color/athena_surface_container" />
+            <stroke android:width="@dimen/athena_border" android:color="@color/athena_surface_container_border" />
+        </shape>
+    </item>
+</ripple>

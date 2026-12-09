@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The ATHENA Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<!-- The ATHENA "A": an open triangle in yellow with a green bar. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="34dp"
+    android:height="34dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="@color/athena_mark_yellow"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M8,42 L24,6 L40,42" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="@color/athena_mark_green"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M15.5,30 H32.5" />
+</vector>
