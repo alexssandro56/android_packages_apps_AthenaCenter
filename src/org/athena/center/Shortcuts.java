@@ -10,7 +10,7 @@ import android.content.Context;
 import android.content.Intent;
 import android.content.pm.PackageManager;
 
-/** The ROM features Athena Center links to. A feature not in this build is left out. */
+/** The ROM features ATHENA Hub links to. A feature not in this build is left out. */
 final class Shortcuts {
 
     static final class Shortcut {
