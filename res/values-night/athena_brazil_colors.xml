@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The ATHENA Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<!-- ATHENA Hub color roles, dark theme (Brazil palette, MD3 Expressive). -->
+<resources>
+    <color name="athena_primary">#FF6ADB8E</color>
+    <color name="athena_on_primary">#FF00391C</color>
+    <color name="athena_primary_container">#FF0E3A22</color>
+    <color name="athena_primary_container_border">#FF1F5A38</color>
+    <color name="athena_on_primary_container">#FFE2E3DD</color>
+    <color name="athena_on_primary_container_variant">#FFC1C9BF</color>
+
+    <color name="athena_secondary">#FFFFDF00</color>
+    <color name="athena_on_secondary">#FF002776</color>
+
+    <color name="athena_tertiary_container">#FF002776</color>
+    <color name="athena_on_tertiary_container">#FFDAE2FF</color>
+
+    <color name="athena_surface">#FF0F1310</color>
+    <color name="athena_surface_container">#FF18201A</color>
+    <color name="athena_surface_container_border">#FF233026</color>
+    <color name="athena_on_surface">#FFE2E3DD</color>
+    <color name="athena_on_surface_variant">#FFC1C9BF</color>
+    <color name="athena_outline">#FF8C938A</color>
+
+    <color name="athena_section_title">#FFFFDF00</color>
+
+    <color name="athena_accent_green">#FF6ADB8E</color>
+    <color name="athena_accent_yellow">#FFFFDF00</color>
+    <color name="athena_accent_blue">#FFB1C5FF</color>
+
+    <color name="athena_mark_yellow">#FFFFDF00</color>
+    <color name="athena_mark_green">#FF6ADB8E</color>
+
+    <color name="athena_ripple">#1FE2E3DD</color>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The ATHENA Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<!-- Middle item of a group: 4dp corners. -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="@color/athena_ripple">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/athena_surface_container" />
+            <corners
+                android:topLeftRadius="@dimen/athena_radius_inner"
+                android:topRightRadius="@dimen/athena_radius_inner"
+                android:bottomLeftRadius="@dimen/athena_radius_inner"
+                android:bottomRightRadius="@dimen/athena_radius_inner" />
+        </shape>
+    </item>
+</ripple>

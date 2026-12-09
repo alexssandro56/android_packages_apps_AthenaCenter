@@ -4,22 +4,107 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
+    <!-- ATHENA Hub: tonal surfaces in the Brazil palette, no shadows. -->
+    <style name="Theme.AthenaHub" parent="@android:style/Theme.DeviceDefault.DayNight">
+        <item name="android:windowBackground">@color/athena_surface</item>
+        <item name="android:statusBarColor">@color/athena_surface</item>
+        <item name="android:navigationBarColor">@color/athena_surface</item>
+        <item name="android:windowLightStatusBar">@bool/athena_light_system_bars</item>
+        <item name="android:windowLightNavigationBar">@bool/athena_light_system_bars</item>
+        <item name="android:colorAccent">@color/athena_primary</item>
+        <item name="android:colorControlActivated">@color/athena_primary</item>
+        <item name="android:colorControlHighlight">@color/athena_ripple</item>
+        <item name="android:textColorPrimary">@color/athena_on_surface</item>
+        <item name="android:textColorSecondary">@color/athena_on_surface_variant</item>
+    </style>
+
+    <!-- Root of the AthenaHub.* text and row styles below. -->
+    <style name="AthenaHub" />
+
+    <!-- Page title: 34sp, medium (500). -->
+    <style name="AthenaHub.Title">
+        <item name="android:textSize">34sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">@color/athena_on_surface</item>
+    </style>
+
+    <!-- Section title: 14sp, medium, yellow on dark and green on light. -->
+    <style name="AthenaHub.SectionTitle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">@dimen/athena_section_gap</item>
+        <item name="android:layout_marginBottom">8dp</item>
+        <item name="android:paddingStart">@dimen/athena_row_padding_horizontal</item>
+        <item name="android:paddingEnd">@dimen/athena_row_padding_horizontal</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">@color/athena_section_title</item>
+        <item name="android:accessibilityHeading">true</item>
+    </style>
+
+    <!-- Tile and card titles: bold. -->
+    <style name="AthenaHub.CardTitle">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/athena_on_surface</item>
+    </style>
+
+    <!-- Summaries: 14sp. -->
+    <style name="AthenaHub.Summary">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/athena_on_surface_variant</item>
+    </style>
+
+    <!-- A grouped, non-interactive row (the ROM information). -->
+    <style name="AthenaHub.GroupRow">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">@dimen/athena_group_gap</item>
+        <item name="android:minHeight">@dimen/athena_row_min_height</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:paddingStart">@dimen/athena_row_padding_horizontal</item>
+        <item name="android:paddingEnd">@dimen/athena_row_padding_horizontal</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:background">@drawable/bg_group_middle</item>
+    </style>
+
+    <!-- Switch with a green track and a check on the thumb when on. -->
+    <style name="AthenaHub.Switch">
+        <item name="android:thumb">@drawable/switch_thumb</item>
+        <item name="android:track">@drawable/switch_track</item>
+        <item name="android:switchPadding">16dp</item>
+        <item name="android:minHeight">@dimen/athena_touch_target</item>
+    </style>
+
+    <!-- Labels and values inside the ROM information rows. -->
     <style name="InfoLabel">
         <item name="android:layout_width">match_parent</item>
         <item name="android:layout_height">wrap_content</item>
-        <item name="android:layout_marginTop">12dp</item>
-        <item name="android:textAppearance">?android:attr/textAppearanceSmall</item>
-        <item name="android:textColor">?android:attr/textColorSecondary</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/athena_on_surface_variant</item>
     </style>
     <style name="InfoValue">
         <item name="android:layout_width">match_parent</item>
         <item name="android:layout_height">wrap_content</item>
-        <item name="android:textAppearance">?android:attr/textAppearanceMedium</item>
+        <item name="android:layout_marginTop">2dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/athena_on_surface</item>
     </style>
-    <style name="OptionSwitch">
+
+    <!-- A grouped switch row; its background (top, middle or bottom) is set per row. -->
+    <style name="OptionSwitch" parent="AthenaHub.Switch">
         <item name="android:layout_width">match_parent</item>
         <item name="android:layout_height">wrap_content</item>
-        <item name="android:minHeight">56dp</item>
-        <item name="android:textAppearance">?android:attr/textAppearanceMedium</item>
+        <item name="android:layout_marginTop">@dimen/athena_group_gap</item>
+        <item name="android:minHeight">@dimen/athena_row_min_height</item>
+        <item name="android:paddingStart">@dimen/athena_row_padding_horizontal</item>
+        <item name="android:paddingEnd">@dimen/athena_row_padding_horizontal</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/athena_on_surface</item>
+        <item name="android:background">@drawable/bg_group_middle</item>
     </style>
 </resources>

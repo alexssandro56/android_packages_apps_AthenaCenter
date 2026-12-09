@@ -4,7 +4,10 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <string name="app_name">Athena Center</string>
+    <string name="app_name">ATHENA Hub</string>
+    <string name="hub_title" translatable="false">ATHENA Hub</string>
+    <string name="navigate_up">Back</string>
+    <string name="about_section">About ATHENA</string>
     <string name="on">On</string>
     <string name="off">Off</string>
 

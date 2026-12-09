@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The ATHENA Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<!-- Highlight card: primary container with a border, 28dp corners, no shadow. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/athena_primary_container" />
+    <corners android:radius="@dimen/athena_radius_card" />
+    <stroke android:width="@dimen/athena_border" android:color="@color/athena_primary_container_border" />
+</shape>

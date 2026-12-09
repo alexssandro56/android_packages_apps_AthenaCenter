@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The ATHENA Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Corners: only these three. -->
+    <dimen name="athena_radius_card">28dp</dimen>
+    <dimen name="athena_radius_inner">4dp</dimen>
+    <dimen name="athena_radius_pill">999dp</dimen>
+
+    <dimen name="athena_page_gutter">16dp</dimen>
+    <dimen name="athena_group_gap">3dp</dimen>
+    <dimen name="athena_grid_gap">12dp</dimen>
+    <dimen name="athena_section_gap">28dp</dimen>
+    <dimen name="athena_touch_target">48dp</dimen>
+    <dimen name="athena_icon_ring">46dp</dimen>
+    <dimen name="athena_icon_ring_stroke">2dp</dimen>
+    <dimen name="athena_border">1dp</dimen>
+    <dimen name="athena_tile_min_height">150dp</dimen>
+    <dimen name="athena_tile_padding">16dp</dimen>
+    <dimen name="athena_row_padding_horizontal">20dp</dimen>
+    <dimen name="athena_row_min_height">72dp</dimen>
+</resources>
